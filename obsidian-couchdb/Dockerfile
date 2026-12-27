@@ -11,7 +11,7 @@
 # CouchDB release.
 # =============================================================================
 
-FROM couchdb:3.5.3
+FROM couchdb:3.5.4
 
 LABEL \
     org.opencontainers.image.title="Obsidian LiveSync Server" \
